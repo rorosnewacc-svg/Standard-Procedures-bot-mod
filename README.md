@@ -1,4 +1,5 @@
 # Standard-Procedures-bot-mod
+this is heavily ai assisted 
 claude made the description i was too tired 🥀
 SPBots - bots that act like players
 
@@ -40,3 +41,5 @@ Bots only join lobbies set to Friends Only with Modded turned on. Friends should
 Settings are in SPBots\settings.cfg, and every command is in README.txt.
 
 Unofficial fan mod. Not affiliated with Hipton or Valve.
+
+Co-authored-by: Claude <noreply@anthropic.com>
